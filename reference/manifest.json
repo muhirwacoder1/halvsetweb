@@ -1,0 +1,45 @@
+{
+  "assets": [
+    {
+      "contentType": "image/png",
+      "id": "3cd9be4e19898f4a",
+      "kind": "image",
+      "name": "a67868258423599.6af63804b86d2.png",
+      "path": "/var/folders/2x/c9c_b40x6f5gqq6ggwqwlrjw0000gn/T/browser-use/assets/25c3159c-005d-44a6-884f-3fa5031b085f/3cd9be4e19898f4a.png",
+      "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_3840/a67868258423599.6af63804b86d2.png"
+    },
+    {
+      "contentType": "image/webp",
+      "id": "cc77e09964451b05",
+      "kind": "image",
+      "name": "a67868258423599.6af63804b86d2.png",
+      "path": "/var/folders/2x/c9c_b40x6f5gqq6ggwqwlrjw0000gn/T/browser-use/assets/25c3159c-005d-44a6-884f-3fa5031b085f/cc77e09964451b05.png",
+      "url": "https://mir-s3-cdn-cf.behance.net/project_modules/2800_webp/a67868258423599.6af63804b86d2.png"
+    },
+    {
+      "contentType": "image/png",
+      "id": "70a5853b01565735",
+      "kind": "image",
+      "name": "98c6da258423599.6af63804b72ff.png",
+      "path": "/var/folders/2x/c9c_b40x6f5gqq6ggwqwlrjw0000gn/T/browser-use/assets/25c3159c-005d-44a6-884f-3fa5031b085f/70a5853b01565735.png",
+      "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_3840/98c6da258423599.6af63804b72ff.png"
+    },
+    {
+      "contentType": "image/webp",
+      "id": "0ca360d4c4ff94e6",
+      "kind": "image",
+      "name": "98c6da258423599.6af63804b72ff.png",
+      "path": "/var/folders/2x/c9c_b40x6f5gqq6ggwqwlrjw0000gn/T/browser-use/assets/25c3159c-005d-44a6-884f-3fa5031b085f/0ca360d4c4ff94e6.png",
+      "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_3840_webp/98c6da258423599.6af63804b72ff.png"
+    }
+  ],
+  "failures": [
+    {
+      "contentType": null,
+      "id": "0cee785ec4271681",
+      "name": "a67868258423599.6af63804b86d2.png",
+      "reason": "Loaded resource fetch failed: Asset bundling failed; page fetch failed: Browser Use encountered an error interacting with this webpage: TypeError: Failed to fetch\n    at e.<computed> (https://www.behance.net/gallery/258423599/ZONO-AI-Companion-App-UXUI-Case-Study?tracking_source=search_projects|ai+chatbot+app&l=1:13:57512)\n    at s.fetch (chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/libs/requests.js:1:3633)\n    at chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/executors/200.js:1:1266\n    at CSe (<anonymous>:1:42)\n    at <anonymous>:1:355",
+      "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_3840_webp/a67868258423599.6af63804b86d2.png"
+    }
+  ]
+}

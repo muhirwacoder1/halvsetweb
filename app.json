@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "zono",
+    "slug": "zono-companion",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "scheme": "zono",
+    "ios": { "supportsTablet": true, "bundleIdentifier": "com.neem.zonocompanion" },
+    "android": { "package": "com.neem.zonocompanion" },
+    "web": { "name": "zono — a little space for you", "bundler": "metro" }
+  }
+}
